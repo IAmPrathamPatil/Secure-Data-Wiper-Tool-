@@ -1,0 +1,20 @@
+2025-09-13 17:32:31,491 - INFO - Wipe operation started - Target: C:/Users/PRATHAM/Downloads/Compressed/House of the Dragon S01 E01-10 WebRip 720p Hindi English MSubs - mkvCinemas, Method: 3 passes
+2025-09-13 17:32:31,492 - INFO - Wipe operation completed - Target: C:/Users/PRATHAM/Downloads/Compressed/House of the Dragon S01 E01-10 WebRip 720p Hindi English MSubs - mkvCinemas, Status: SUCCESS
+2025-09-13 17:32:31,496 - INFO - Certificate generated - Type: JSON, Path: wipe_certificate_House of the Dragon S01 E01-10 WebRip 720p Hindi English MSubs - mkvCinemas.json
+2025-09-13 17:32:31,504 - INFO - Certificate generated - Type: PDF, Path: wipe_certificate_House of the Dragon S01 E01-10 WebRip 720p Hindi English MSubs - mkvCinemas.pdf
+2025-09-13 18:12:41,016 - INFO - Wipe operation started - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/test, Method: 3 passes
+2025-09-13 18:12:41,017 - INFO - Wipe operation completed - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/test, Status: SUCCESS
+2025-09-13 18:12:41,020 - INFO - Certificate generated - Type: JSON, Path: wipe_certificate_test.json
+2025-09-13 18:12:41,032 - INFO - Certificate generated - Type: PDF, Path: wipe_certificate_test.pdf
+2025-09-13 18:19:08,879 - INFO - Wipe operation started - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/New folder, Method: 3 passes
+2025-09-13 18:19:08,880 - INFO - Wipe operation completed - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/New folder, Status: SUCCESS
+2025-09-13 18:19:08,884 - INFO - Certificate generated - Type: JSON, Path: wipe_certificate_New folder.json
+2025-09-13 18:19:08,894 - INFO - Certificate generated - Type: PDF, Path: wipe_certificate_New folder.pdf
+2025-09-13 18:23:32,135 - INFO - Wipe operation started - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/New folder, Method: 3 passes
+2025-09-13 18:23:32,135 - INFO - Wipe operation completed - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/New folder, Status: SUCCESS
+2025-09-13 18:23:32,139 - INFO - Certificate generated - Type: JSON, Path: wipe_certificate_New folder.json
+2025-09-13 18:23:32,148 - INFO - Certificate generated - Type: PDF, Path: wipe_certificate_New folder.pdf
+2025-09-13 18:31:46,220 - INFO - Wipe operation started - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/deleted data, Method: 3 passes
+2025-09-13 18:31:46,221 - INFO - Wipe operation completed - Target: C:/Users/PRATHAM/Downloads/Compressed/Better Call Saul S01 E01-10 BluRay 720p Hindi English ESub - mkvCinemas/deleted data, Status: SUCCESS
+2025-09-13 18:31:46,225 - INFO - Certificate generated - Type: JSON, Path: certificates\wipe_certificate_deleted data.json
+2025-09-13 18:31:46,234 - INFO - Certificate generated - Type: PDF, Path: certificates\wipe_certificate_deleted data.pdf
